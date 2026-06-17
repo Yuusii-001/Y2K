@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERO AVENUE — Timeless Style. Hotter Prices.</title>
+  <meta name="description" content="VERO AVENUE — Y2K Uhren & Schmuck. Digitale & Quarz-Uhren, Iced-Out Armbänder. Summer Sale: bis zu 25 % sparen. Weltweiter Versand in 3–5 Tagen." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Countdown-Bar -->
+  <div class="countdown" id="countdown">
+    <div class="cd-left">
+      <strong>Time is ticking</strong>
+      <span>Sale endet in:</span>
+    </div>
+    <div class="cd-clock" id="cdClock" aria-live="off">
+      <div><b id="cdD">00</b><i>Tage</i></div><span class="colon">:</span>
+      <div><b id="cdH">05</b><i>Std</i></div><span class="colon">:</span>
+      <div><b id="cdM">10</b><i>Min</i></div><span class="colon">:</span>
+      <div><b id="cdS">57</b><i>Sek</i></div>
+    </div>
+    <div class="cd-save">◷ SAVE 10%</div>
+  </div>
+
+  <!-- Promo-Ticker -->
+  <div class="promo" aria-hidden="true">
+    <div class="promo-track">
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+      <span>10 % CODE <b>Y2K2026</b></span><span>★</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-side nav-left">
+      <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <button class="icon-btn" aria-label="Suche">⌕</button>
+    </div>
+
+    <a class="brand" href="#top" aria-label="VERO AVENUE Startseite">
+      <span class="brand-mono">A</span>
+      <span class="brand-word">VERO AVENUE</span>
+    </a>
+
+    <div class="nav-side nav-right">
+      <button class="icon-btn" aria-label="Konto">◓</button>
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="Warenkorb">
+        ⛁<span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- mobiles Menü -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#shop">Shop</a>
+    <a href="#uhren">Uhren</a>
+    <a href="#schmuck">Schmuck</a>
+    <a href="#perfect-fit">Find your fit</a>
+    <a href="#design">Über uns</a>
+  </div>
+
+  <main id="top">
+    <!-- HERO: SUMMER SALE -->
+    <section class="hero">
+      <div class="hero-watch hero-watch-l" aria-hidden="true">
+        <span class="hw-brand">VEROAVENUE</span>
+        <!-- rotes Zifferblatt -->
+        <svg viewBox="0 0 200 260" class="watch-svg"><use href="#watch" /></svg>
+      </div>
+
+      <div class="hero-center reveal">
+        <p class="hero-kicker">VEROAVENUE</p>
+        <h1 class="hero-title">SUMMER<br /><span class="sale">SALE</span></h1>
+        <p class="hero-tag">TIMELESS STYLE. <b>HOTTER PRICES.</b></p>
+        <a href="#shop" class="btn btn-dark">Jetzt einkaufen</a>
+      </div>
+
+      <div class="hero-watch hero-watch-r" aria-hidden="true">
+        <span class="hw-brand">VEROAVENUE</span>
+        <!-- blaues Zifferblatt -->
+        <svg viewBox="0 0 200 260" class="watch-svg watch-blue"><use href="#watch" /></svg>
+      </div>
+    </section>
+
+    <!-- Versand-Ticker -->
+    <div class="shipbar" aria-hidden="true">
+      <div class="shipbar-track">
+        <span>3–5 Tage Versand</span><span>•</span>
+        <span>3–5 Tage Versand</span><span>•</span>
+        <span>3–5 Tage Versand</span><span>•</span>
+        <span>3–5 Tage Versand</span><span>•</span>
+        <span>3–5 Tage Versand</span><span>•</span>
+        <span>3–5 Tage Versand</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- BESTSELLER GRID -->
+    <section id="shop" class="shop">
+      <div id="uhren" class="grid">
+        <article class="card reveal" data-name="Y2K Digital Fusion" data-price="59.95" data-dial="red" data-shape="square">
+          <div class="card-media">
+            <span class="badge-sale">Sale</span>
+            <svg viewBox="0 0 200 260" class="watch-svg"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>Y2K Digital Fusion</h3>
+            <p class="prices"><span class="now">59,95 €</span><span class="was">79,99 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-name="Y2K Alien Quartz Watch" data-price="59.95" data-dial="blue" data-shape="square">
+          <div class="card-media">
+            <svg viewBox="0 0 200 260" class="watch-svg watch-blue"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>Y2K Alien Quartz Watch</h3>
+            <p class="prices"><span class="now">59,95 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-name="Quartz Watch" data-price="59.95" data-dial="ice" data-shape="square">
+          <div class="card-media">
+            <svg viewBox="0 0 200 260" class="watch-svg watch-ice"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>Quartz Watch</h3>
+            <p class="prices"><span class="now">59,95 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-name="Fire Dragon Pattern Quartz" data-price="59.95" data-dial="dark" data-shape="square">
+          <div class="card-media">
+            <svg viewBox="0 0 200 260" class="watch-svg watch-dark"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>Dynamic Digital Display Fire Dragon Pattern Quartz</h3>
+            <p class="prices"><span class="now">59,95 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FREE SHIPPING Banner -->
+    <div class="freebar" aria-hidden="true">
+      <div class="freebar-track">
+        <span>FREE SHIPPING WORLDWIDE</span><span>✦</span>
+        <span>FREE SHIPPING WORLDWIDE</span><span>✦</span>
+        <span>FREE SHIPPING WORLDWIDE</span><span>✦</span>
+        <span>FREE SHIPPING WORLDWIDE</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- LUXURY TIMEPIECES -->
+    <section class="luxury">
+      <header class="sec-head reveal">
+        <h2>Luxury Timepieces</h2>
+        <p>Statement-Uhren mit Strass-Lünette — fürs Handgelenk, das auffallen will.</p>
+      </header>
+      <div class="grid">
+        <article class="card reveal" data-name="POEDAGAR Square Fashion Woman" data-price="59.95" data-dial="pink">
+          <div class="card-media">
+            <svg viewBox="0 0 200 260" class="watch-svg watch-pink watch-iced"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>POEDAGAR Square Fashion Woman</h3>
+            <p class="prices"><span class="now">59,95 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-name="POEDAGAR Emerald" data-price="59.95" data-dial="green">
+          <div class="card-media">
+            <span class="badge-sale">Sale</span>
+            <svg viewBox="0 0 200 260" class="watch-svg watch-green watch-iced"><use href="#watch" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>POEDAGAR</h3>
+            <p class="prices"><span class="now">59,95 €</span><span class="was">79,99 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCHMUCK -->
+    <section id="schmuck" class="jewel">
+      <header class="sec-head reveal">
+        <h2>Iced-Out Schmuck</h2>
+        <p>Funkelnde Armbänder, die jedes Outfit veredeln.</p>
+      </header>
+      <div class="grid grid-jewel">
+        <article class="card card-jewel reveal" data-name="UWIN Iced Baby Blue" data-price="47.59" data-variant="Silver blue">
+          <div class="card-media">
+            <span class="badge-sale">Sale</span>
+            <svg viewBox="0 0 220 220" class="bracelet-svg"><use href="#bracelet" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>UWIN Iced Baby Blue</h3>
+            <p class="prices"><span class="now">47,59 €</span><span class="was">59,99 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <div class="swatches" role="group" aria-label="Farbe wählen">
+              <button class="sw sw-blue active" data-variant="Silver blue" title="Silver blue"></button>
+              <button class="sw sw-white" data-variant="Silver white" title="Silver white"></button>
+            </div>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+
+        <article class="card card-jewel reveal" data-name="UWIN Tennis Bracelet" data-price="44.99" data-variant="Silver white">
+          <div class="card-media">
+            <svg viewBox="0 0 220 220" class="bracelet-svg bracelet-white"><use href="#bracelet" /></svg>
+          </div>
+          <div class="card-body">
+            <h3>UWIN Tennis Bracelet</h3>
+            <p class="prices"><span class="now">44,99 €</span></p>
+            <p class="tax">Inkl. Steuern</p>
+            <button class="add">In den Warenkorb</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FIND YOUR PERFECT FIT -->
+    <section id="perfect-fit" class="fit">
+      <header class="sec-head reveal">
+        <h2>Find your perfect fit</h2>
+        <p>Discover the best of both worlds</p>
+        <div class="fit-cta">
+          <a href="#shop" class="btn btn-line">Alle anzeigen</a>
+          <a href="#shop" class="btn btn-dark">Jetzt einkaufen</a>
+        </div>
+      </header>
+
+      <div class="carousel reveal">
+        <button class="car-btn prev" id="carPrev" aria-label="Vorheriges">‹</button>
+        <div class="car-stage">
+          <svg viewBox="0 0 200 260" class="watch-svg car-watch" id="carWatch"><use href="#watch" /></svg>
+          <div class="car-box" aria-hidden="true">VERO<br>AVENUE</div>
+        </div>
+        <button class="car-btn next" id="carNext" aria-label="Nächstes">›</button>
+        <div class="car-dots" id="carDots"></div>
+      </div>
+    </section>
+
+    <!-- INTENTIONAL DESIGN -->
+    <section id="design" class="design">
+      <div class="design-inner reveal">
+        <h2>Intentional design</h2>
+        <p>
+          Wir entwerfen Produkte, die echte Bedürfnisse erfüllen — mit klarem
+          Design und ehrlichen Materialien. Saphirbeschichtetes Mineralglas,
+          Edelstahlgehäuse und zuverlässige Quarz- und Digitalwerke. Stil aus
+          den 2000ern, gebaut für heute.
+        </p>
+        <div class="design-stats">
+          <div><b>50k+</b><span>verkaufte Stücke</span></div>
+          <div><b>4,8 / 5</b><span>aus 2.300 Reviews</span></div>
+          <div><b>3–5 Tage</b><span>weltweiter Versand</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="kontakt" class="newsletter">
+      <div class="news-inner reveal">
+        <h2>Sichere dir 10 % Rabatt</h2>
+        <p>Trag dich ein und erhalte deinen Code <b>Y2K2026</b> sowie neue Drops zuerst.</p>
+        <form id="newsForm" class="news-form" novalidate>
+          <input type="email" id="email" placeholder="Deine E-Mail-Adresse" required />
+          <button type="submit" class="btn btn-dark">Code sichern</button>
+        </form>
+        <small id="newsNote" class="news-note"></small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-mono">A</span>
+        <span class="brand-word">VERO AVENUE</span>
+        <p>Y2K Uhren &amp; Schmuck.<br />Timeless style. Hotter prices.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Shop</h4>
+        <a href="#uhren">Uhren</a>
+        <a href="#schmuck">Schmuck</a>
+        <a href="#shop">Sale</a>
+      </div>
+      <div class="foot-col">
+        <h4>Hilfe</h4>
+        <a href="#">Versand &amp; Lieferung</a>
+        <a href="#">Rückgabe</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <div class="foot-col">
+        <h4>Folge uns</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> VERO AVENUE · Alle Rechte vorbehalten</span>
+      <div class="foot-links">
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">AGB</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Wiederverwendbare SVG-Symbole -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- Uhr (eckiges Stahlgehäuse + Gliederarmband) -->
+    <symbol id="watch" viewBox="0 0 200 260">
+      <defs>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fdfdfe" />
+          <stop offset="35%" stop-color="#c3c8d0" />
+          <stop offset="55%" stop-color="#eef1f5" />
+          <stop offset="100%" stop-color="#9aa1ac" />
+        </linearGradient>
+        <linearGradient id="link" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#aeb4bf" />
+          <stop offset="50%" stop-color="#f1f3f7" />
+          <stop offset="100%" stop-color="#aeb4bf" />
+        </linearGradient>
+      </defs>
+      <!-- Armband oben -->
+      <g class="band">
+        <rect x="62" y="6"  width="76" height="16" rx="4" fill="url(#link)" />
+        <rect x="62" y="26" width="76" height="16" rx="4" fill="url(#link)" />
+        <rect x="62" y="46" width="76" height="18" rx="4" fill="url(#link)" />
+      </g>
+      <!-- Armband unten -->
+      <g class="band">
+        <rect x="62" y="196" width="76" height="18" rx="4" fill="url(#link)" />
+        <rect x="62" y="218" width="76" height="16" rx="4" fill="url(#link)" />
+        <rect x="62" y="238" width="76" height="16" rx="4" fill="url(#link)" />
+      </g>
+      <!-- Gehäuse -->
+      <rect class="case" x="40" y="58" width="120" height="144" rx="26" fill="url(#steel)" stroke="#7d838d" stroke-width="1.5" />
+      <!-- Lünette / Iced -->
+      <rect class="bezel" x="52" y="70" width="96" height="120" rx="20" fill="var(--bezel, #2a2d33)" />
+      <!-- Zifferblatt -->
+      <rect class="dial" x="62" y="80" width="76" height="100" rx="14" fill="var(--dial, #c2362b)" />
+      <!-- Zeiger -->
+      <line x1="100" y1="130" x2="100" y2="98"  stroke="#fff" stroke-width="3" stroke-linecap="round" />
+      <line x1="100" y1="130" x2="124" y2="130" stroke="#fff" stroke-width="2.5" stroke-linecap="round" />
+      <circle cx="100" cy="130" r="3.5" fill="#fff" />
+      <!-- Krone -->
+      <rect x="158" y="120" width="9" height="20" rx="2" fill="url(#steel)" />
+    </symbol>
+
+    <!-- Armband (Blütenglieder mit Steinen) -->
+    <symbol id="bracelet" viewBox="0 0 220 220">
+      <!-- Ring aus Blütengliedern wird per app.js erzeugt -->
+      <circle cx="110" cy="110" r="72" fill="none" stroke="#dfe2e8" stroke-width="10" opacity=".6" />
+      <g class="flowers"></g>
+    </symbol>
+  </svg>
+
+  <script src="app.js"></script>
+</body>
+</html>
